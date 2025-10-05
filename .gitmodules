@@ -1,0 +1,3 @@
+[submodule "chromoscan"]
+	path = chromoscan
+	url = ./chromoscan
